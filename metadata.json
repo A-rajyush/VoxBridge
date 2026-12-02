@@ -1,0 +1,6 @@
+{
+  "name": "VoxBridge Frontline — Multilingual Code-Switch Intent Roadmap & Studio",
+  "description": "Enterprise architectural roadmap, code-switching intent recognition sandbox, and business process mapping platform for frontline teams across Tier-2 and Tier-3 multilingual markets.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
