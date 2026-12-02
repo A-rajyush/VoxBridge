@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoxBridge Frontline — Multilingual Code-Switch Intent Roadmap & Studio</title>
+  <meta name="description" content="Enterprise architectural roadmap, code-switching intent recognition sandbox, and business process mapping platform for frontline teams across Tier-2 and Tier-3 multilingual markets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --font-display: 'Plus Jakarta Sans', sans-serif;
+      --font-sans: 'Public Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+    }
+    .font-display {
+      font-family: var(--font-display);
+    }
+    .font-mono-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-600 selection:text-white min-h-screen flex flex-col">
+  <!-- Strict 3-Zone Top Bar Contract -->
+  <header class="flex items-center justify-between gap-8 px-6 py-4 bg-white border-b border-slate-200 sticky top-0 z-30">
+    <a href="#top" onclick="switchTab('roadmap'); return false;" class="text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 font-display">
+      VoxBridge Frontline
+    </a>
+
+    <nav aria-label="Primary Workspace Navigation" class="flex items-center gap-6 text-sm font-medium text-slate-600 overflow-x-auto">
+      <a href="#roadmap" id="nav-roadmap" onclick="switchTab('roadmap'); return false;" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1 text-slate-900 underline underline-offset-8 decoration-2 decoration-blue-600">
+        Architecture Roadmap
+      </a>
+      <a href="#sandbox" id="nav-sandbox" onclick="switchTab('sandbox'); return false;" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">
+        Code-Switch Sandbox
+      </a>
+      <a href="#matrix" id="nav-matrix" onclick="switchTab('matrix'); return false;" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">
+        Process Mapping Matrix
+      </a>
+      <a href="#full-blueprint" onclick="switchTab('roadmap'); document.getElementById('sandbox-view-container').scrollIntoView({behavior:'smooth'}); return false;" class="hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1">
+        Full Blueprint
+      </a>
+    </nav>
+
+    <div class="flex items-center shrink-0">
+      <button type="button" id="header-cta-btn" onclick="togglePrimaryView()" class="px-4 py-2 text-xs font-semibold text-white bg-slate-900 rounded-lg hover:bg-slate-800 transition-colors whitespace-nowrap shrink-0">
+        Launch Intent Studio
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="flex-1 max-w-[1380px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+    <!-- SECTION 1: ROADMAP & ARCHITECTURE -->
+    <section id="roadmap-view-container" class="space-y-8">
+      <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-slate-200">
+          <div class="max-w-3xl space-y-2">
+            <p class="text-xs font-medium text-blue-700 tracking-wide">
+              System Architecture &amp; Execution Roadmap · Tier-2 &amp; Tier-3 Multilingual Markets
+            </p>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 font-display">
+              Multilingual Code-Switching Intent Recognition &amp; Business Process Mapping Roadmap
+            </h1>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              End-to-end engineering blueprint for decoding intra-sentential language switching in high-noise frontline environments (storefronts, streets, vehicles, call centers), mapping customer intent to deterministic enterprise workflows, and responding in the customer’s preferred language with human-in-the-loop control.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <button type="button" onclick="document.getElementById('sandbox-view-container').scrollIntoView({behavior:'smooth'})" class="px-4 py-2 text-xs font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors whitespace-nowrap shrink-0">
+              Test Live Code-Switch Sandbox →
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-6">
+          <div>
+            <p class="text-xs text-slate-500">Overall System Readiness</p>
+            <p id="readiness-pct-label" class="mt-1 text-2xl font-bold text-slate-900 font-mono-num">58%</p>
+            <p id="readiness-sub-label" class="mt-1 text-xs text-slate-500 font-mono-num">5 completed · 4 active · 3 planned</p>
+          </div>
+          <div>
+            <p class="text-xs text-slate-500">End-to-End Voice-to-Action Latency Budget</p>
+            <p class="mt-1 text-2xl font-bold text-slate-900 font-mono-num">248 ms</p>
+            <p class="mt-1 text-xs text-slate-500 font-mono-num">ASR 35ms · LID 42ms · NLU 68ms · SOP 28ms · TTS 75ms</p>
+          </div>
+          <div>
+            <p class="text-xs text-slate-500">Intra-Sentential Switch-Point F1</p>
+            <p class="mt-1 text-2xl font-bold text-slate-900 font-mono-num">96.1%</p>
+            <p class="mt-1 text-xs text-slate-500">Across Hinglish, Spanglish, Tanglish &amp; Kanglish</p>
+          </div>
+          <div>
+            <p class="text-xs text-slate-500">High-Noise Frontline SNR Resilience</p>
+            <p class="mt-1 text-2xl font-bold text-slate-900 font-mono-num">75–88 dB</p>
+            <p class="mt-1 text-xs text-slate-500">Curbside traffic, storefronts &amp; in-vehicle cabins</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5-Stage Pipeline Blueprint -->
+      <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 font-display">
+              End-to-End Code-Switching Recognition &amp; Process Execution Pipeline
+            </h2>
+            <p class="text-xs text-slate-500 mt-0.5">
+              5-stage streaming architecture transforming noisy mixed-language speech into verified enterprise transactions
+            </p>
+          </div>
+          <p class="text-xs font-medium text-slate-600 font-mono-num">
+            Total P95 Budget: 248 ms · Human-in-the-Loop Gate Enabled
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs text-slate-500">
+              <span class="font-semibold text-blue-700 truncate">01. Acoustic DSP &amp; VAD</span>
+              <span class="font-mono-num font-medium text-slate-700 whitespace-nowrap shrink-0">35 ms</span>
+            </div>
+            <h3 class="mt-2 text-sm font-semibold text-slate-900">Noise-Robust Speech Isolation</h3>
+            <p class="mt-1 text-xs font-medium text-slate-700">75–88 dB storefront, traffic &amp; cabin noise cancellation</p>
+            <p class="mt-2 text-xs text-slate-500 leading-relaxed">Directional beamforming strips horn transients and cross-talk while preserving regional phonetic boundaries.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 md:pt-0 md:border-t-0 md:border-l md:border-slate-200 md:pl-6">
+            <div class="flex items-center justify-between gap-2 text-xs text-slate-500">
+              <span class="font-semibold text-blue-700 truncate">02. Code-Switch Tokenizer</span>
+              <span class="font-mono-num font-medium text-slate-700 whitespace-nowrap shrink-0">42 ms</span>
+            </div>
+            <h3 class="mt-2 text-sm font-semibold text-slate-900">Frame-Level LID &amp; Switch Detector</h3>
+            <p class="mt-1 text-xs font-medium text-slate-700">Intra-sentential Matrix vs. Embedded token tagging</p>
+            <p class="mt-2 text-xs text-slate-500 leading-relaxed">Identifies mid-sentence language shifts (Hinglish, Spanglish, Tanglish, Kanglish) and normalizes dual scripts.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 md:pt-0 md:border-t-0 md:border-l md:border-slate-200 md:pl-6">
+            <div class="flex items-center justify-between gap-2 text-xs text-slate-500">
+              <span class="font-semibold text-blue-700 truncate">03. Semantic Intent Graph</span>
+              <span class="font-mono-num font-medium text-slate-700 whitespace-nowrap shrink-0">68 ms</span>
+            </div>
+            <h3 class="mt-2 text-sm font-semibold text-slate-900">Cross-Lingual SOV/SVO Normalizer</h3>
+            <p class="mt-1 text-xs font-medium text-slate-700">Canonical English ontology + alphanumeric slot extraction</p>
+            <p class="mt-2 text-xs text-slate-500 leading-relaxed">Resolves mixed syntax where English nouns take regional postpositions and extracts Order IDs, amounts, and times.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 md:pt-0 md:border-t-0 md:border-l md:border-slate-200 md:pl-6">
+            <div class="flex items-center justify-between gap-2 text-xs text-slate-500">
+              <span class="font-semibold text-blue-700 truncate">04. Process State Machine</span>
+              <span class="font-mono-num font-medium text-slate-700 whitespace-nowrap shrink-0">28 ms</span>
+            </div>
+            <h3 class="mt-2 text-sm font-semibold text-slate-900">Deterministic SOP &amp; API Mapper</h3>
+            <p class="mt-1 text-xs font-medium text-slate-700">ERP / OMS / SCADA schema binding + HITL guardrail</p>
+            <p class="mt-2 text-xs text-slate-500 leading-relaxed">Maps intent and extracted slots to concrete enterprise API payloads with risk-tiered human approval gates.</p>
+          </div>
+          <div class="pt-4 border-t border-slate-200 md:pt-0 md:border-t-0 md:border-l md:border-slate-200 md:pl-6">
+            <div class="flex items-center justify-between gap-2 text-xs text-slate-500">
+              <span class="font-semibold text-blue-700 truncate">05. Language-Mirrored TTS</span>
+              <span class="font-mono-num font-medium text-slate-700 whitespace-nowrap shrink-0">75 ms</span>
+            </div>
+            <h3 class="mt-2 text-sm font-semibold text-slate-900">Preferred-Dialect Voice Synthesis</h3>
+            <p class="mt-1 text-xs font-medium text-slate-700">Dynamic TTS matching customer code-switch ratio</p>
+            <p class="mt-2 text-xs text-slate-500 leading-relaxed">Replies in the customer’s exact preferred language blend while keeping the frontline operator in control.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Phase Roadmap Container -->
+      <div id="phases-list-container" class="space-y-6"></div>
+    </section>
+
+    <!-- SECTION 2: CODE-SWITCH SANDBOX -->
+    <section id="sandbox-view-container" class="space-y-8 pt-4 border-t border-slate-200">
+      <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-slate-200 pb-6">
+          <div class="space-y-1 max-w-3xl">
+            <p class="text-xs font-medium text-blue-700">Interactive NLU &amp; Process Orchestration Workbench</p>
+            <h2 class="text-2xl font-bold text-slate-900 font-display">
+              Code-Switching Intent Recognition &amp; Business Process Sandbox
+            </h2>
+            <p class="text-sm text-slate-600">
+              Inspect how mid-sentence language switching (Hinglish, Spanglish, Tanglish, Kanglish) is tokenized, normalized into canonical intent frames, and mapped to enterprise workflows under noisy frontline acoustic conditions.
+            </p>
+          </div>
+          <button type="button" onclick="cycleScenarioPreset()" class="px-4 py-2 text-xs font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap shrink-0">
+            Simulate Frontline Voice Stream
+          </button>
+        </div>
+
+        <div class="space-y-2">
+          <p class="text-xs font-medium text-slate-700">Select Tier-2 / Tier-3 Frontline Code-Switched Scenario Preset:</p>
+          <div id="preset-buttons-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 pt-2">
+          <div class="lg:col-span-2">
+            <label for="utterance-textarea" class="block text-xs font-medium text-slate-700 mb-1.5">
+              Customer / Frontline Mixed-Language Utterance (Supports Hindi, Spanish, Tamil, Kannada, Marathi + English)
+            </label>
+            <textarea id="utterance-textarea" rows="2" class="w-full px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg bg-white text-slate-900"></textarea>
+          </div>
+          <div>
+            <label for="noise-select" class="block text-xs font-medium text-slate-700 mb-1.5">
+              Ambient Frontline Acoustic Environment
+            </label>
+            <select id="noise-select" onchange="runSandboxAnalysis()" class="w-full px-3 py-2.5 text-sm border border-slate-300 rounded-lg bg-white text-slate-900">
+              <option value="street_delivery">Busy Street &amp; Traffic Curbside (85 dB · SNR +6 dB)</option>
+              <option value="storefront">Crowded Retail Storefront (76 dB · SNR +11 dB)</option>
+              <option value="in_vehicle">In-Vehicle Cab &amp; Fleet Cabin (81 dB · SNR +8 dB)</option>
+              <option value="call_center">High-Density Regional Call Center (68 dB · SNR +16 dB)</option>
+            </select>
+            <p id="active-dsp-label" class="mt-1.5 text-xs text-slate-500">Active DSP: Transient Horn &amp; Engine Suppression DSP</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div id="codeswitch-summary-meta" class="flex flex-wrap items-center gap-2 text-xs text-slate-600"></div>
+          <button type="button" onclick="runSandboxAnalysis()" class="px-4 py-2 text-xs font-semibold text-white bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors whitespace-nowrap shrink-0">
+            Analyze &amp; Map Intent
+          </button>
+        </div>
+      </div>
+
+      <!-- Token Stream & Canonical Translation -->
+      <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-4">
+          <div>
+            <h3 class="text-base font-bold text-slate-900 font-display">
+              01. Intra-Sentential Code-Switching Token Lattice &amp; Boundary Detection
+            </h3>
+            <p class="text-xs text-slate-500">
+              Every token is tagged by language script and grammatical role; ⇄ marks mid-sentence code-switch boundaries
+            </p>
+          </div>
+          <div id="pipeline-latency-badge" class="text-xs text-slate-600 font-mono-num">Pipeline Stage Latency: 245 ms</div>
+        </div>
+
+        <div id="token-lattice-container" class="flex flex-wrap items-center gap-2"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-4 border-t border-slate-200">
+          <div class="space-y-3">
+            <p class="text-xs font-semibold text-slate-700">02. Canonical Semantic English Normalization (SOV/SVO Resolved)</p>
+            <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+              <p id="canonical-english-output" class="text-sm font-medium text-slate-900 leading-relaxed"></p>
+              <div id="intent-confidence-meta" class="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-500"></div>
+            </div>
+          </div>
+          <div class="space-y-3">
+            <p class="text-xs font-semibold text-slate-700">03. Cross-Lingual Extracted Operational Slots &amp; Entities</p>
+            <div class="border border-slate-200 rounded-lg overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold text-slate-600">
+                    <th class="py-2 px-3">Slot Key</th>
+                    <th class="py-2 px-3">Normalized Value</th>
+                    <th class="py-2 px-3">Source Span</th>
+                    <th class="py-2 px-3 text-right">Conf.</th>
+                  </tr>
+                </thead>
+                <tbody id="extracted-slots-tbody" class="divide-y divide-slate-200 text-xs"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mapped Process & Preferred Language Response -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+        <div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+              <div>
+                <p class="text-xs font-medium text-blue-700">04. Deterministic Business Process Binding</p>
+                <h3 id="sop-workflow-heading" class="text-base font-bold text-slate-900 mt-0.5"></h3>
+              </div>
+              <span id="sop-sla-badge" class="text-xs font-medium text-slate-600 font-mono-num"></span>
+            </div>
+            <div id="sop-metadata-rows" class="space-y-2 text-xs text-slate-600"></div>
+          </div>
+          <div class="space-y-2 pt-3 border-t border-slate-200">
+            <p class="text-xs font-semibold text-slate-700">Generated Enterprise JSON Payload:</p>
+            <pre id="json-payload-pre" class="p-3 rounded-lg bg-slate-900 text-slate-100 text-[11px] overflow-x-auto leading-relaxed font-mono-num"></pre>
+          </div>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+              <div>
+                <p class="text-xs font-medium text-emerald-700">05. Customer Preferred-Language Response &amp; Frontline Copilot</p>
+                <h3 id="preferred-lang-heading" class="text-base font-bold text-slate-900 mt-0.5"></h3>
+              </div>
+              <button type="button" onclick="speakPreferredResponse()" class="px-3 py-1.5 text-xs font-semibold text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors whitespace-nowrap shrink-0">
+                Play Voice Response (TTS)
+              </button>
+            </div>
+            <div class="p-4 rounded-lg bg-emerald-50/50 border border-emerald-200 space-y-2">
+              <p class="text-xs font-medium text-emerald-800">Synthesized Response in Customer Preferred Language Mix:</p>
+              <p id="preferred-lang-response-text" class="text-base font-semibold text-slate-900 leading-relaxed"></p>
+            </div>
+            <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200 space-y-1">
+              <p class="text-xs font-semibold text-slate-800">Frontline Human-in-the-Loop Decision Coaching</p>
+              <p id="operator-coaching-text" class="text-xs text-slate-600 leading-relaxed"></p>
+            </div>
+          </div>
+          <div class="space-y-3 pt-3 border-t border-slate-200">
+            <div id="execution-status-banner" class="hidden p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-xs font-medium text-emerald-900"></div>
+            <div class="flex items-center justify-between gap-3">
+              <div id="required-approval-label" class="text-xs text-slate-500"></div>
+              <button type="button" onclick="approveAndExecuteProcess()" class="px-4 py-2.5 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-700 rounded-lg transition-colors whitespace-nowrap shrink-0">
+                Approve &amp; Execute Business Process
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROCESS MAPPING MATRIX & BENCHMARKS -->
+    <section id="matrix-view-container" class="space-y-8 pt-4 border-t border-slate-200">
+      <div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+        <div class="p-6 border-b border-slate-200">
+          <h2 class="text-xl font-bold text-slate-900 font-display">
+            Tier-2 &amp; Tier-3 Code-Switching Acoustic &amp; Semantic Benchmark Matrix
+          </h2>
+          <p class="text-xs text-slate-500 mt-0.5">
+            Evaluated across 82 dB curbside &amp; storefront noise profiles with intra-sentential language switching
+          </p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-slate-200 bg-slate-50 text-xs font-semibold text-slate-600">
+                <th class="py-3 px-4">Code-Switched Language Pair</th>
+                <th class="py-3 px-4">Target Tier-2 / Tier-3 Corridors</th>
+                <th class="py-3 px-4">Script &amp; Phonetic Normalizer</th>
+                <th class="py-3 px-4 text-right">Switch-Point F1</th>
+                <th class="py-3 px-4 text-right">Entity Slot Recall</th>
+                <th class="py-3 px-4 text-right">82 dB Noise WER</th>
+                <th class="py-3 px-4 text-right">P95 Latency</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-xs">
+              <tr>
+                <td class="py-3.5 px-4 font-semibold text-slate-900">Hindi + English (Hinglish)</td>
+                <td class="py-3.5 px-4 text-slate-600">North &amp; Central Tier-2/3 Corridors (Jaipur, Indore, Lucknow)</td>
+                <td class="py-3.5 px-4 text-slate-600">Devanagari + Romanized Phonetic Lattice</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-emerald-700 font-mono-num">97.2%</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-slate-900 font-mono-num">98.1%</td>
+                <td class="py-3.5 px-4 text-right text-slate-700 font-mono-num">6.4%</td>
+                <td class="py-3.5 px-4 text-right font-medium text-slate-900 font-mono-num">225 ms</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-semibold text-slate-900">Spanish + English (Spanglish)</td>
+                <td class="py-3.5 px-4 text-slate-600">LATAM &amp; Border Retail / Logistics Hubs (Monterrey, El Paso)</td>
+                <td class="py-3.5 px-4 text-slate-600">Latin Diacritic-Agnostic Tokenizer</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-emerald-700 font-mono-num">97.8%</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-slate-900 font-mono-num">98.5%</td>
+                <td class="py-3.5 px-4 text-right text-slate-700 font-mono-num">5.9%</td>
+                <td class="py-3.5 px-4 text-right font-medium text-slate-900 font-mono-num">210 ms</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-semibold text-slate-900">Tamil + English (Tanglish)</td>
+                <td class="py-3.5 px-4 text-slate-600">South Industrial &amp; Utility Zones (Coimbatore, Madurai, Trichy)</td>
+                <td class="py-3.5 px-4 text-slate-600">Tamil Script + Agglutinative Suffix Stemmer</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-emerald-700 font-mono-num">95.4%</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-slate-900 font-mono-num">96.8%</td>
+                <td class="py-3.5 px-4 text-right text-slate-700 font-mono-num">7.2%</td>
+                <td class="py-3.5 px-4 text-right font-medium text-slate-900 font-mono-num">242 ms</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-semibold text-slate-900">Kannada + English (Kanglish)</td>
+                <td class="py-3.5 px-4 text-slate-600">Karnataka Tier-2 Fulfillment &amp; Fleet Hubs (Mysuru, Hubballi)</td>
+                <td class="py-3.5 px-4 text-slate-600">Kannada Script + Romanized Dravidian Morpheme Graph</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-emerald-700 font-mono-num">94.9%</td>
+                <td class="py-3.5 px-4 text-right font-semibold text-slate-900 font-mono-num">96.2%</td>
+                <td class="py-3.5 px-4 text-right text-slate-700 font-mono-num">7.6%</td>
+                <td class="py-3.5 px-4 text-right font-medium text-slate-900 font-mono-num">248 ms</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t border-slate-200 py-6 px-6">
+    <div class="max-w-[1380px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>VoxBridge Frontline · Multilingual Code-Switching Intent Recognition &amp; Business Process Orchestration</p>
+      <p>Designed for Tier-2 &amp; Tier-3 Frontline Operations · Human-in-the-Loop Guardrails Active</p>
+    </div>
+  </footer>
+
+  <script>
+    const ROADMAP_PHASES = [
+      {
+        id: 'phase-1',
+        timeframe: 'Q1 · Weeks 1–8',
+        title: 'Phase 1: Noise-Robust Acoustic Front-End & Code-Switch Tokenizer',
+        objective: 'Isolate primary customer speech in 75–88 dB frontline environments and detect intra-sentential language switch boundaries at sub-word granularity.',
+        latency: '110 ms',
+        accuracy: '94.2%',
+        deliverables: [
+          { id: 'd1', layer: 'Acoustic & ASR', owner: 'Edge Audio DSP Team', target: '+9.4 dB SNR gain in traffic', title: 'Multi-Microphone Spectral Noise Suppression (75–88 dB Bazaar & Vehicle Profiles)', note: 'On-device RNNoise + Conformer front-end stripping vehicle horn harmonics without clipping code-switched fricatives.', status: 'completed' },
+          { id: 'd2', layer: 'Code-Switching NLP', owner: 'Multilingual Speech Lab', target: '96.1% switch boundary F1', title: 'Frame-Level Language Identification (LID) & Switch-Point Boundary Detector', note: 'Sliding 40ms phonetic window classifies Matrix vs. Embedded language tokens across Hindi, Tamil, Kannada, Spanish, and English.', status: 'completed' },
+          { id: 'd3', layer: 'Code-Switching NLP', owner: 'Core NLP Platform', target: '<18ms normalization latency', title: 'Unified Dual-Script & Romanized Transliteration Normalizer', note: 'Maps phonetic Romanized tokens ("kal", "pannunga", "mañana") and native scripts into a canonical phoneme-grapheme lattice.', status: 'completed' }
+        ]
+      },
+      {
+        id: 'phase-2',
+        timeframe: 'Q2 · Weeks 9–16',
+        title: 'Phase 2: Cross-Lingual Semantic Intent Graph & Mixed-Syntax Slot Extraction',
+        objective: 'Translate code-switched utterances into a canonical semantic frame while preserving domain entities across mixed grammatical word orders (SOV + SVO).',
+        latency: '185 ms',
+        accuracy: '95.8%',
+        deliverables: [
+          { id: 'd4', layer: 'Code-Switching NLP', owner: 'Semantic Graph Team', target: '95.4% semantic equivalence', title: 'SOV-to-SVO Code-Switch Dependency Parser & Canonical Semantic Translator', note: 'Resolves mixed grammar where English nouns are inflected with regional postpositions ("order ko cancel kar do", "refund pannunga").', status: 'completed' },
+          { id: 'd5', layer: 'Code-Switching NLP', owner: 'Applied NLU Guild', target: '97.5% entity slot recall', title: 'Cross-Lingual Domain Entity & Alphanumeric Slot Extractor', note: 'Extracts Order IDs, SKU codes, rupee/peso amounts, and spoken regional dates ("kal subah", "próximo martes", "naalai").', status: 'in_progress' },
+          { id: 'd6', layer: 'Acoustic & ASR', owner: 'Conversational Resilience', target: '38% reduction in false slots', title: 'Mid-Sentence Self-Correction & Regional Honorific Disfluency Filter', note: 'Handles natural frontline speech repairs and vocatives ("bhaiya", "anna", "jefe").', status: 'in_progress' }
+        ]
+      },
+      {
+        id: 'phase-3',
+        timeframe: 'Q3 · Weeks 17–24',
+        title: 'Phase 3: Deterministic Business Process Mapper & Human-in-the-Loop Guardrails',
+        objective: 'Bind recognized intents and extracted slots to executable enterprise workflows (OMS, ERP, Field Dispatch, Billing) with confidence-tiered human control.',
+        latency: '240 ms',
+        accuracy: '98.1%',
+        deliverables: [
+          { id: 'd7', layer: 'Process Mapping', owner: 'Workflow Orchestration', target: '100% schema-valid API payloads', title: 'Deterministic Intent-to-SOP State Machine & Schema Validator', note: 'Maps canonical intent frames to versioned enterprise SOP workflows with strict JSON schema validation before execution.', status: 'completed' },
+          { id: 'd8', layer: 'Human-in-the-Loop & Voice', owner: 'Frontline Experience', target: '<2.5s agent verification time', title: 'Risk-Tiered Human-in-the-Loop (HITL) Approval Gate for Frontline Staff', note: 'Auto-executes read-only lookups; requires one-tap frontline rep confirmation for refunds, reroutes, and billing waivers.', status: 'in_progress' },
+          { id: 'd9', layer: 'Process Mapping', owner: 'Dialogue Policy Team', target: '89% single-turn slot recovery', title: 'Missing-Slot Clarification Generator in Customer Preferred Dialect', note: 'Automatically prompts the customer in their active code-switch ratio when a required business process parameter is missing.', status: 'planned' }
+        ]
+      },
+      {
+        id: 'phase-4',
+        timeframe: 'Q4 · Weeks 25–36',
+        title: 'Phase 4: Adaptive Language-Mirroring Voice Synthesis & Tier-2/3 Edge Scale',
+        objective: 'Deliver natural, code-switch-aware voice responses in the customer’s preferred language blend while operating reliably across low-bandwidth regional hubs.',
+        latency: '310 ms',
+        accuracy: '97.4%',
+        deliverables: [
+          { id: 'd10', layer: 'Human-in-the-Loop & Voice', owner: 'Voice Synthesis Team', target: '4.6 / 5.0 native MOS score', title: 'Dynamic Code-Switch Ratio Mirroring & Natural Prosody TTS Engine', note: 'Matches the customer’s Matrix Language (e.g., 65% Hindi / 35% English technical nouns) so responses never sound stiff.', status: 'in_progress' },
+          { id: 'd11', layer: 'Acoustic & ASR', owner: 'Edge Infrastructure', target: '99.4% uptime on 3G/4G corridors', title: 'Low-Bandwidth Hybrid Edge-Cloud Fallback for Tier-3 Field Operations', note: 'Caches quantized top-30 frontline intents locally when cellular packet loss exceeds 12%.', status: 'planned' },
+          { id: 'd12', layer: 'Human-in-the-Loop & Voice', owner: 'MLOps & Quality Assurance', target: 'Weekly dialect adapter refresh', title: 'Continuous Frontline Override Telemetry & Dialect Active Learning Loop', note: 'Captures frontline rep edits to slot values or translations and fine-tunes regional dialect adapters.', status: 'planned' }
+        ]
+      }
+    ];
+
+    const PRESETS = [
+      {
+        id: 'hinglish-logistics',
+        title: 'Hinglish Curbside Parcel Reroute',
+        region: 'Jaipur / Lucknow Tier-2 Logistics Hub',
+        mix: 'Hindi + English (Hinglish · Intra-Sentential)',
+        noise: 'street_delivery',
+        utterance: 'Bhaiya mera order #IND-4829 aaj evening tak delivery mat karo, kal subah 10 AM ko office reception pe drop kar dena please.'
+      },
+      {
+        id: 'spanglish-retail',
+        title: 'Spanglish Storefront Damaged Screen Exchange',
+        region: 'Monterrey / El Paso Retail Service Counter',
+        mix: 'Spanish + English (Spanglish · Mid-Clause Switch)',
+        noise: 'storefront',
+        utterance: 'Hola, compré este smart blender yesterday pero el glass jar llegó totally cracked en la box, necesito un instant exchange por favor (#ORD-9921).'
+      },
+      {
+        id: 'tanglish-utility',
+        title: 'Tanglish Field Grid Voltage Fluctuation Alert',
+        region: 'Coimbatore / Madurai Industrial Corridor',
+        mix: 'Tamil + English (Tanglish · Technical Noun Embedding)',
+        noise: 'in_vehicle',
+        utterance: 'Anna, Sector-4 feeder line la morning irundhu heavy voltage fluctuation irukku, three-phase motor trip aagudhu, urgent technician dispatch pannunga.'
+      },
+      {
+        id: 'hinglish-emi',
+        title: 'Hinglish Micro-Credit EMI Bounce Penalty Dispute',
+        region: 'Indore / Nagpur Tier-3 Branch Desk',
+        mix: 'Hindi + English (Hinglish · Financial Ledger Terms)',
+        noise: 'call_center',
+        utterance: 'Maam mera loan account #LN-7740 se ₹450 extra late penalty kat gaya hai, server down tha isliye auto-debit fail hua, please penalty waive kar dijiye.'
+      }
+    ];
+
+    const LEXICON = {
+      bhaiya: { lang: 'HI', gloss: 'brother (polite)' },
+      mera: { lang: 'HI', gloss: 'my' },
+      aaj: { lang: 'HI', gloss: 'today' },
+      tak: { lang: 'HI', gloss: 'until / by' },
+      mat: { lang: 'HI', gloss: 'do not' },
+      karo: { lang: 'HI', gloss: 'do' },
+      kal: { lang: 'HI', gloss: 'tomorrow' },
+      subah: { lang: 'HI', gloss: 'morning' },
+      ko: { lang: 'HI', gloss: 'at / to' },
+      pe: { lang: 'HI', gloss: 'at / on' },
+      kar: { lang: 'HI', gloss: 'do / complete' },
+      dena: { lang: 'HI', gloss: 'give / execute' },
+      se: { lang: 'HI', gloss: 'from' },
+      kat: { lang: 'HI', gloss: 'deducted' },
+      gaya: { lang: 'HI', gloss: 'happened' },
+      hai: { lang: 'HI', gloss: 'is' },
+      tha: { lang: 'HI', gloss: 'was' },
+      isliye: { lang: 'HI', gloss: 'therefore' },
+      hua: { lang: 'HI', gloss: 'occurred' },
+      dijiye: { lang: 'HI', gloss: 'please do' },
+      hola: { lang: 'ES', gloss: 'hello' },
+      'compré': { lang: 'ES', gloss: 'I bought' },
+      este: { lang: 'ES', gloss: 'this' },
+      pero: { lang: 'ES', gloss: 'but' },
+      el: { lang: 'ES', gloss: 'the' },
+      'llegó': { lang: 'ES', gloss: 'arrived' },
+      en: { lang: 'ES', gloss: 'in' },
+      la: { lang: 'ES', gloss: 'the / in' },
+      necesito: { lang: 'ES', gloss: 'I need' },
+      un: { lang: 'ES', gloss: 'a / an' },
+      por: { lang: 'ES', gloss: 'for' },
+      favor: { lang: 'ES', gloss: 'please' },
+      anna: { lang: 'TA', gloss: 'elder brother' },
+      irundhu: { lang: 'TA', gloss: 'since / from' },
+      irukku: { lang: 'TA', gloss: 'there is' },
+      aagudhu: { lang: 'TA', gloss: 'is happening' },
+      pannunga: { lang: 'TA', gloss: 'please execute' }
+    };
+
+    let activePresetIdx = 0;
+
+    function renderRoadmap() {
+      let total = 0, completed = 0, active = 0, planned = 0;
+      const container = document.getElementById('phases-list-container');
+      container.innerHTML = ROADMAP_PHASES.map(phase => {
+        const compCount = phase.deliverables.filter(d => d.status === 'completed').length;
+        const pct = Math.round((compCount / phase.deliverables.length) * 100);
+        const rowsHtml = phase.deliverables.map(del => {
+          total++;
+          if (del.status === 'completed') completed++;
+          else if (del.status === 'in_progress') active++;
+          else planned++;
+
+          const statusLabel = del.status === 'completed' ? 'Completed' : del.status === 'in_progress' ? 'In Progress' : 'Planned';
+          const statusColor = del.status === 'completed' ? 'text-emerald-700' : del.status === 'in_progress' ? 'text-amber-700' : 'text-slate-500';
+          return `
+            <div class="p-5 hover:bg-slate-50/80 transition-colors flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div class="space-y-1.5 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                  <span class="font-medium text-slate-700">${del.layer}</span>
+                  <span>·</span>
+                  <span>${del.owner}</span>
+                  <span>·</span>
+                  <span class="font-medium text-slate-800 font-mono-num">Target: ${del.target}</span>
+                </div>
+                <h4 class="text-sm font-semibold text-slate-900">${del.title}</h4>
+                <p class="text-xs text-slate-600 leading-relaxed">${del.note}</p>
+              </div>
+              <button type="button" onclick="toggleDeliverable('${del.id}')" class="px-3 py-1.5 text-xs font-medium border border-slate-200 rounded-lg bg-white hover:bg-slate-100 transition-colors whitespace-nowrap shrink-0 ${statusColor}">
+                ${statusLabel}
+              </button>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div class="bg-white border border-slate-200 rounded-xl overflow-hidden">
+            <div class="p-6 border-b border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="space-y-1 max-w-3xl">
+                <div class="flex items-center gap-2 text-xs text-slate-500">
+                  <span class="font-semibold text-blue-700">${phase.timeframe}</span>
+                  <span>·</span>
+                  <span class="font-mono-num">Target Latency: ${phase.latency}</span>
+                  <span>·</span>
+                  <span class="font-mono-num">Target F1 Accuracy: ${phase.accuracy}</span>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900 font-display">${phase.title}</h3>
+                <p class="text-sm text-slate-600">${phase.objective}</p>
+              </div>
+              <div class="text-right shrink-0">
+                <p class="text-xs text-slate-500">Phase Completion</p>
+                <p class="text-sm font-bold text-slate-900 font-mono-num">${compCount} / ${phase.deliverables.length} (${pct}%)</p>
+              </div>
+            </div>
+            <div class="divide-y divide-slate-200">${rowsHtml}</div>
+          </div>
+        `;
+      }).join('');
+
+      const overallPct = Math.round(((completed + active * 0.5) / total) * 100);
+      document.getElementById('readiness-pct-label').textContent = overallPct + '%';
+      document.getElementById('readiness-sub-label').textContent = `${completed} completed · ${active} active · ${planned} planned`;
+    }
+
+    function toggleDeliverable(id) {
+      const next = { planned: 'in_progress', in_progress: 'completed', completed: 'planned' };
+      ROADMAP_PHASES.forEach(p => p.deliverables.forEach(d => {
+        if (d.id === id) d.status = next[d.status];
+      }));
+      renderRoadmap();
+    }
+
+    function renderPresets() {
+      const grid = document.getElementById('preset-buttons-grid');
+      grid.innerHTML = PRESETS.map((p, idx) => `
+        <button type="button" onclick="selectPreset(${idx})" class="text-left p-3.5 rounded-lg border transition-colors ${idx === activePresetIdx ? 'border-blue-600 bg-blue-50/40 text-slate-900' : 'border-slate-200 bg-white hover:bg-slate-50 text-slate-700'}">
+          <p class="text-xs font-semibold text-slate-900 leading-snug">${p.title}</p>
+          <p class="mt-1 text-xs text-slate-500">${p.region}</p>
+          <p class="mt-1.5 text-xs font-medium text-blue-700">${p.mix}</p>
+        </button>
+      `).join('');
+    }
+
+    function selectPreset(idx) {
+      activePresetIdx = idx;
+      const p = PRESETS[idx];
+      document.getElementById('utterance-textarea').value = p.utterance;
+      document.getElementById('noise-select').value = p.noise;
+      document.getElementById('execution-status-banner').classList.add('hidden');
+      renderPresets();
+      runSandboxAnalysis();
+    }
+
+    function cycleScenarioPreset() {
+      selectPreset((activePresetIdx + 1) % PRESETS.length);
+    }
+
+    function runSandboxAnalysis() {
+      const text = document.getElementById('utterance-textarea').value.trim();
+      const lower = text.toLowerCase();
+      const words = text ? text.split(/\s+/) : [];
+      const isTamil = /\b(anna|irundhu|irukku|pannunga)\b/.test(lower);
+      const isSpanish = /\b(hola|pero|necesito|por|favor)\b/.test(lower);
+
+      let switchPoints = 0;
+      let prevLang = null;
+      const tokens = words.map(w => {
+        const clean = w.replace(/[.,!?;:()"]/g, '').toLowerCase();
+        let entry = LEXICON[clean];
+        if (clean === 'la' && isTamil) entry = { lang: 'TA', gloss: 'in / at (locative)' };
+        const lang = entry ? entry.lang : 'EN';
+        const gloss = entry ? entry.gloss : (/^#[a-z0-9-]+$/i.test(clean) ? 'Reference ID' : clean);
+        const isSwitch = prevLang !== null && prevLang !== lang;
+        if (isSwitch) switchPoints++;
+        prevLang = lang;
+        return { text: w, lang, gloss, isSwitch };
+      });
+
+      const colorMap = {
+        HI: 'border-amber-300 bg-amber-50/70 text-amber-950',
+        ES: 'border-emerald-300 bg-emerald-50/70 text-emerald-950',
+        TA: 'border-purple-300 bg-purple-50/70 text-purple-950',
+        EN: 'border-blue-200 bg-blue-50/60 text-slate-900'
+      };
+
+      document.getElementById('token-lattice-container').innerHTML = tokens.map(t => `
+        ${t.isSwitch ? '<span class="text-xs font-bold text-blue-600 px-0.5">⇄</span>' : ''}
+        <div class="px-2.5 py-1.5 rounded-lg border text-xs ${colorMap[t.lang] || colorMap.EN}">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-semibold">${t.text}</span>
+            <span class="text-[10px] font-mono-num uppercase opacity-75">${t.lang}</span>
+          </div>
+          <p class="text-[11px] opacity-75 mt-0.5 truncate max-w-[130px]">${t.gloss}</p>
+        </div>
+      `).join('');
+
+      const csi = tokens.length > 1 ? Math.min(100, Math.round((switchPoints / (tokens.length - 1)) * 145)) : 0;
+      const matrixLabel = isSpanish ? 'Español (Spanglish)' : isTamil ? 'தமிழ் (Tanglish)' : 'हिन्दी (Hinglish)';
+      document.getElementById('codeswitch-summary-meta').innerHTML = `
+        <span>Matrix Language: <strong class="text-slate-900">${matrixLabel}</strong></span>
+        <span>·</span>
+        <span class="font-mono-num">Switch Points: <strong class="text-slate-900">${switchPoints}</strong></span>
+        <span>·</span>
+        <span class="font-mono-num">Code-Switch Index (CSI): <strong class="text-slate-900">${csi}/100</strong></span>
+      `;
+
+      let intent = 'LOGISTICS_DELIVERY_RESCHEDULE';
+      let sop = 'SOP-LOG-204 · OMS_DELIVERY_REROUTE_V3';
+      let sys = 'Regional Logistics OMS & Rider Dispatch';
+      let endpoint = 'POST /v3/oms/shipments/{order_id}/reschedule';
+      let gate = 'Frontline One-Tap Approval';
+      let sla = '15s';
+      let canonical = 'Do not deliver my order #IND-4829 this evening; please reschedule and drop it at the office reception tomorrow morning at 10:00 AM.';
+      let responseLang = 'Hinglish (Mirrored 55% Hindi · 45% English)';
+      let responseText = 'Ji bilkul! Aapka order #IND-4829 aaj evening se reschedule ho gaya hai. Kal subah sharp 10:00 AM ko rider aapke office reception pe parcel drop kar denge.';
+      let coaching = 'Confirm office reception gate pass requirement; OMS slot lock valid for 24h.';
+      let slots = [
+        { k: 'order_id', v: '#IND-4829', s: '#IND-4829', c: '99%' },
+        { k: 'target_time_window', v: 'Tomorrow · 10:00 AM IST', s: 'kal subah 10 AM', c: '96%' },
+        { k: 'delivery_point', v: 'Office Reception Desk', s: 'office reception pe', c: '95%' }
+      ];
+
+      if (isSpanish || lower.includes('cracked') || lower.includes('exchange')) {
+        intent = 'RETAIL_DEFECT_INSTANT_EXCHANGE';
+        sop = 'SOP-RET-118 · POS_INSTANT_REPLACEMENT_V2';
+        sys = 'Storefront POS & Inventory Ledger';
+        endpoint = 'POST /v2/pos/returns/instant-exchange';
+        sla = '30s';
+        canonical = 'Hello, I purchased this smart blender yesterday, but the glass jar arrived completely cracked inside the box. I need an immediate replacement for order #ORD-9921, please.';
+        responseLang = 'Spanglish (Mirrored 60% Español · 40% English)';
+        responseText = 'Una disculpa por el inconveniente. He registrado el cracked glass jar de su orden #ORD-9921 y autoricé un instant exchange en mostrador sin costo adicional.';
+        coaching = 'Verify serial sticker on blender base before handing over replacement jar from Counter Bin B4.';
+        slots = [
+          { k: 'order_id', v: '#ORD-9921', s: '#ORD-9921', c: '99%' },
+          { k: 'defect_category', v: 'PHYSICAL_GLASS_FRACTURE', s: 'glass jar totally cracked', c: '97%' },
+          { k: 'resolution_type', v: 'INSTANT_UNIT_EXCHANGE', s: 'instant exchange por favor', c: '96%' }
+        ];
+      } else if (isTamil || lower.includes('voltage') || lower.includes('feeder')) {
+        intent = 'FIELD_UTILITY_PRIORITY_DISPATCH';
+        sop = 'SOP-FLD-409 · SCADA_FIELD_CREW_DISPATCH';
+        sys = 'Field Service Grid & Crew Telemetry';
+        endpoint = 'POST /v1/grid/incidents/priority-dispatch';
+        gate = 'Supervisor Dual-Signoff';
+        sla = '45s';
+        canonical = 'Brother, there has been severe voltage fluctuation on the SECTOR-4 feeder line since morning causing three-phase motors to trip; please dispatch an emergency technician immediately.';
+        responseLang = 'Tanglish (Mirrored 55% Tamil · 45% English)';
+        responseText = 'கவலைப்படாதீங்க அண்ணா (No worries Anna), SECTOR-4 feeder line voltage fluctuation complaint P1 priority-la register aagirukku. Field technician van 18 minutes-la spot-ku varanga.';
+        coaching = 'SCADA confirms 14% phase imbalance on Feeder-04; require Supervisor Dual-Signoff for mobile crew dispatch.';
+        slots = [
+          { k: 'feeder_zone', v: 'SECTOR-4', s: 'Sector-4 feeder line', c: '99%' },
+          { k: 'fault_symptom', v: 'THREE_PHASE_VOLTAGE_SURGE', s: 'heavy voltage fluctuation', c: '96%' },
+          { k: 'severity_level', v: 'P1_INDUSTRIAL_FEEDER', s: 'urgent technician dispatch', c: '95%' }
+        ];
+      } else if (lower.includes('penalty') || lower.includes('loan') || lower.includes('waive')) {
+        intent = 'FINANCE_EMI_PENALTY_WAIVER';
+        sop = 'SOP-FIN-312 · CORE_LEDGER_FEE_REVERSAL';
+        sys = 'Core Banking & Micro-Credit Ledger';
+        endpoint = 'POST /v2/ledger/accounts/{account_id}/fee-waiver';
+        sla = '20s';
+        canonical = "Ma'am, an extra ₹450 late penalty was deducted from my loan account #LN-7740 because auto-debit failed during a server outage. Please waive the penalty charge.";
+        responseLang = 'Hinglish (Mirrored Polite Branch Dialect)';
+        responseText = 'Namaste, aapke loan account #LN-7740 par gateway downtime verify ho gaya hai. ₹450 ka late penalty charge waive kar diya gaya hai aur updated ledger receipt SMS kar di gayi hai.';
+        coaching = 'Gateway outage window confirmed in NPCI log; fee reversal eligible under Tier-2 Goodwill Policy.';
+        slots = [
+          { k: 'order_id', v: '#LN-7740', s: '#LN-7740', c: '99%' },
+          { k: 'disputed_amount', v: '₹450', s: '₹450 extra late penalty', c: '98%' },
+          { k: 'requested_action', v: 'LATE_FEE_REVERSAL', s: 'penalty waive kar dijiye', c: '97%' }
+        ];
+      }
+
+      document.getElementById('canonical-english-output').textContent = `“${canonical}”`;
+      document.getElementById('intent-confidence-meta').innerHTML = `
+        <span>Recognized Intent: <strong class="text-slate-900">${intent}</strong></span>
+        <span>·</span>
+        <span class="font-mono-num">Confidence: <strong class="text-emerald-700">94%</strong></span>
+      `;
+      document.getElementById('extracted-slots-tbody').innerHTML = slots.map(s => `
+        <tr>
+          <td class="py-2 px-3 font-medium text-slate-900 font-mono-num">${s.k}</td>
+          <td class="py-2 px-3 font-semibold text-blue-700 font-mono-num">${s.v}</td>
+          <td class="py-2 px-3 text-slate-500">${s.s}</td>
+          <td class="py-2 px-3 text-right font-mono-num text-slate-700">${s.c}</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('sop-workflow-heading').textContent = sop;
+      document.getElementById('sop-sla-badge').textContent = `SLA: ${sla}`;
+      document.getElementById('sop-metadata-rows').innerHTML = `
+        <div class="flex items-center justify-between"><span>Target Enterprise System:</span><strong class="text-slate-900">${sys}</strong></div>
+        <div class="flex items-center justify-between"><span>Endpoint Binding:</span><code class="text-slate-900 font-semibold font-mono-num">${endpoint}</code></div>
+        <div class="flex items-center justify-between"><span>Human-in-the-Loop Control Gate:</span><strong class="text-amber-700">${gate}</strong></div>
+      `;
+
+      const payload = {
+        workflow_id: sop.split(' · ')[0],
+        intent_code: intent,
+        code_switch_index: csi,
+        human_in_the_loop_gate: gate
+      };
+      slots.forEach(s => { payload[s.k] = s.v; });
+      document.getElementById('json-payload-pre').textContent = JSON.stringify(payload, null, 2);
+
+      document.getElementById('preferred-lang-heading').textContent = responseLang;
+      document.getElementById('preferred-lang-response-text').textContent = `“${responseText}”`;
+      document.getElementById('operator-coaching-text').textContent = coaching;
+      document.getElementById('required-approval-label').innerHTML = `Requires: <strong class="text-slate-800">${gate}</strong>`;
+    }
+
+    function speakPreferredResponse() {
+      const text = document.getElementById('preferred-lang-response-text').textContent.replace(/[“”]/g, '');
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        window.speechSynthesis.speak(utter);
+      }
+    }
+
+    function approveAndExecuteProcess() {
+      const sop = document.getElementById('sop-workflow-heading').textContent;
+      const lang = document.getElementById('preferred-lang-heading').textContent;
+      const banner = document.getElementById('execution-status-banner');
+      banner.textContent = `✓ Executed ${sop}. Localized response dispatched in ${lang}.`;
+      banner.classList.remove('hidden');
+    }
+
+    function switchTab(tab) {
+      const r = document.getElementById('roadmap-view-container');
+      const s = document.getElementById('sandbox-view-container');
+      const m = document.getElementById('matrix-view-container');
+      const nr = document.getElementById('nav-roadmap');
+      const ns = document.getElementById('nav-sandbox');
+      const nm = document.getElementById('nav-matrix');
+      const activeCls = 'text-slate-900 underline underline-offset-8 decoration-2 decoration-blue-600';
+
+      [nr, ns, nm].forEach(el => { el.className = 'hover:text-slate-900 transition-colors whitespace-nowrap shrink-0 py-1'; });
+
+      if (tab === 'sandbox') {
+        r.classList.add('hidden');
+        s.classList.remove('hidden');
+        m.classList.add('hidden');
+        ns.className += ' ' + activeCls;
+        document.getElementById('header-cta-btn').textContent = 'View 4-Phase Roadmap';
+      } else if (tab === 'matrix') {
+        r.classList.add('hidden');
+        s.classList.add('hidden');
+        m.classList.remove('hidden');
+        nm.className += ' ' + activeCls;
+        document.getElementById('header-cta-btn').textContent = 'Launch Intent Studio';
+      } else {
+        r.classList.remove('hidden');
+        s.classList.remove('hidden');
+        m.classList.remove('hidden');
+        nr.className += ' ' + activeCls;
+        document.getElementById('header-cta-btn').textContent = 'Launch Intent Studio';
+      }
+    }
+
+    function togglePrimaryView() {
+      const r = document.getElementById('roadmap-view-container');
+      switchTab(r.classList.contains('hidden') ? 'roadmap' : 'sandbox');
+    }
+
+    renderRoadmap();
+    selectPreset(0);
+  </script>
+</body>
+</html>
