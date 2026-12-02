@@ -46,8 +46,12 @@ const INITIAL_EXECUTION_LOGS: ExecutedResolutionLog[] = [
   },
 ];
 
-export default function HomePage() {
-  const [activeTab, setActiveTab] = useState<ActiveWorkspaceTab>('roadmap');
+export function WorkspaceShell({
+  initialTab = 'roadmap',
+}: {
+  initialTab?: ActiveWorkspaceTab;
+}) {
+  const [activeTab, setActiveTab] = useState<ActiveWorkspaceTab>(initialTab);
   const [phases, setPhases] = useState<RoadmapPhase[]>(INITIAL_ROADMAP_PHASES);
   const [rules, setRules] = useState<BusinessProcessRule[]>(INITIAL_BUSINESS_PROCESS_RULES);
   const [executionLogs, setExecutionLogs] =
@@ -222,3 +226,8 @@ export default function HomePage() {
     </div>
   );
 }
+
+export default function HomePage() {
+  return <WorkspaceShell initialTab="roadmap" />;
+}
+
